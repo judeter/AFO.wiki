@@ -17,6 +17,7 @@ cd 3rdparty\boost  # From root AFO directory.
 ./bootstrap.bat
 ./b2 headers
 ```
+Note running `./bootstrap.bat` and  `./b2 headers` appear to create new files, however git doesent see them as new. Not sure why but these steps are nessisary to put the header files in nessisary location to reffrance them by `boost/<library>.hpp`
 
 
 ## Adding a library
